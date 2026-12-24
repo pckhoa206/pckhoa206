@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=190&section=header&text=Ph%E1%BA%A1m%20Ch%E1%BA%A5n%20Khoa&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20%40%20HCMUS%20%7C%20Applied%20ML%20%26%20AI%20Systems&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=190&section=header&text=Ph%E1%BA%A1m%20Ch%E1%BA%A5n%20Khoa&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20%40%20HCMUS%20%7C%20Applied%20ML%20and%20AI%20Systems&descAlignY=58&descSize=16" width="100%" alt="Header Banner" />
 
   <a href="https://github.com/pckhoa206">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+Self-Verifying+Multi-Agent+AI+Systems;Deploying+Quantized+TTS+on+Qualcomm+Hexagon+NPU;Engineering+Bilingual+NLP+%26+Zero-Trust+AI+Apps" alt="Typing SVG" />
